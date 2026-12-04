@@ -225,38 +225,26 @@ docker compose up --build
 
 ---
 
-## 6. كيف ترفعه على GitHub وتجعله يلفت النظر
+## 6. المشروع على GitHub
 
-### أ) إنشاء الـ Repository
-1. ادخل GitHub ← **New repository**.
-2. الاسم: `customer-churn-ml`
-3. الوصف (Description):
-   `End-to-end ML project: predicts customer churn with XGBoost/Scikit-learn, explains each prediction with SHAP, served via FastAPI and a Streamlit app. Tested, Dockerized, CI on GitHub Actions.`
-4. اجعله **Public**، ولا تضف README أو .gitignore (موجودين عندنا).
+### ما تم عمله
+- الـ Repository: https://github.com/Omar-Aqel/customer-churn-ml (Public)
+- الوصف (Description) والـ Topics مضافة:
+  `machine-learning` `python` `scikit-learn` `xgboost` `shap` `fastapi` `streamlit` `churn-prediction` `data-science` `docker`
+- الـ CI (GitHub Actions) يشغّل `ruff` و `pytest` مع كل push.
+- المشروع مضاف لـ README البروفايل كبطاقة عريضة، عن طريق ملف `profile.config.json` في repo البروفايل. README البروفايل يُولَّد تلقائياً من هذا الملف، فأي تعديل مستقبلي يكون هناك وليس في README نفسه.
 
-### ب) رفع الكود
-المشروع فيه `git` جاهز وأول commit موجود. فقط:
+### إذا عدّلت الكود لاحقاً
 ```powershell
-git remote add origin https://github.com/<اسم-حسابك>/customer-churn-ml.git
-git push -u origin main
+git add -A
+git commit -m "وصف التعديل"
+git push
 ```
 
-### ج) تحسينات مهمة بعد الرفع
-1. **Topics**: من صفحة الـ repo ← ⚙️ بجانب About ← أضف:
-   `machine-learning` `python` `scikit-learn` `xgboost` `shap` `fastapi` `streamlit` `churn-prediction` `data-science` `docker`
-2. **Pin**: من صفحة بروفايلك ← *Customize your pins* ← اختر هذا المشروع. اجعله **أول** مشروع.
-3. **صور الواجهة**: موجودة في `docs/images/app_result.jpg` و `app_batch.jpg` ومربوطة في الـ README. إذا أردت صوراً أوضح، شغّل الواجهة على شاشتك وخذ screenshot بنفس الأسماء.
-4. **نشر مجاني أونلاين (اختياري لكن قوي جداً):** على [Streamlit Community Cloud](https://streamlit.io/cloud) اربط الـ repo واختر `app/streamlit_app.py`. ضع الرابط في أعلى الـ README. مسؤول التوظيف يحب أن يجرّب بنقرة واحدة.
-
-### د) إضافته لـ README البروفايل
-في ملف README البروفايل (الذي فيه مشاريعك الخمسة) أضف سطراً مثل:
-
-```markdown
-### Customer Churn Prediction — Python · ML
-Predicts which telecom customers will cancel (ROC-AUC 0.84), explains every prediction with SHAP,
-and serves it through a FastAPI service and a Streamlit app. Tested with pytest, Dockerized, CI on GitHub Actions.
-[Code](https://github.com/<اسم-حسابك>/customer-churn-ml)
-```
+### خطوات تعملها أنت (GitHub لا يسمح بها عن طريق الأدوات)
+1. **Pin**: من صفحة بروفايلك ← *Customize your pins* ← اختر `customer-churn-ml` واجعله من أول المشاريع.
+2. **صور الواجهة**: موجودة في `docs/images/app_result.jpg` و `app_batch.jpg` ومربوطة في الـ README. إذا أردت صوراً أوضح، شغّل الواجهة على شاشتك وخذ screenshot بنفس الأسماء.
+3. **نشر مجاني أونلاين (اختياري لكن قوي جداً):** على [Streamlit Community Cloud](https://streamlit.io/cloud) سجّل دخول بحساب GitHub، اختر الـ repo والملف `app/streamlit_app.py`. ضع الرابط في أعلى الـ README. مسؤول التوظيف يحب أن يجرّب بنقرة واحدة.
 
 ---
 
@@ -321,7 +309,7 @@ and serves it through a FastAPI service and a Streamlit app. Tested with pytest,
 > Just shipped a new project: a customer churn prediction system in Python.
 > It compares 3 models, picks the best with cross-validation, explains each prediction with SHAP, and runs as a FastAPI service with a Streamlit front end.
 > Biggest lesson: on imbalanced data, the decision threshold matters as much as the model. Tuning it lifted recall from 79% to 92%.
-> Code: <رابط الـ repo>
+> Code: https://github.com/Omar-Aqel/customer-churn-ml
 > #MachineLearning #Python #DataScience
 
 </div>

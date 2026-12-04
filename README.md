@@ -1,6 +1,6 @@
 # Customer Churn Prediction
 
-![CI](https://github.com/<your-username>/customer-churn-ml/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Omar-Aqel/customer-churn-ml/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.7-orange)
 ![XGBoost](https://img.shields.io/badge/XGBoost-3-green)
