@@ -1,0 +1,112 @@
+[
+  {
+    "feature": "tenure",
+    "label": "Months as a customer",
+    "importance": 0.8716
+  },
+  {
+    "feature": "Contract",
+    "label": "Contract",
+    "importance": 0.573
+  },
+  {
+    "feature": "InternetService",
+    "label": "Internet service",
+    "importance": 0.4608
+  },
+  {
+    "feature": "MonthlyCharges",
+    "label": "Monthly charges",
+    "importance": 0.2117
+  },
+  {
+    "feature": "OnlineSecurity",
+    "label": "Online security",
+    "importance": 0.2048
+  },
+  {
+    "feature": "tenure_group",
+    "label": "Customer age group",
+    "importance": 0.1964
+  },
+  {
+    "feature": "TechSupport",
+    "label": "Tech support",
+    "importance": 0.1767
+  },
+  {
+    "feature": "PaymentMethod",
+    "label": "Payment method",
+    "importance": 0.1677
+  },
+  {
+    "feature": "PaperlessBilling",
+    "label": "Paperless billing",
+    "importance": 0.1673
+  },
+  {
+    "feature": "num_services",
+    "label": "Number of services",
+    "importance": 0.1498
+  },
+  {
+    "feature": "StreamingMovies",
+    "label": "Streaming movies",
+    "importance": 0.1477
+  },
+  {
+    "feature": "TotalCharges",
+    "label": "Total charges",
+    "importance": 0.1418
+  },
+  {
+    "feature": "StreamingTV",
+    "label": "Streaming TV",
+    "importance": 0.1376
+  },
+  {
+    "feature": "MultipleLines",
+    "label": "Multiple lines",
+    "importance": 0.1238
+  },
+  {
+    "feature": "OnlineBackup",
+    "label": "Online backup",
+    "importance": 0.1077
+  },
+  {
+    "feature": "Dependents",
+    "label": "Has dependents",
+    "importance": 0.0892
+  },
+  {
+    "feature": "DeviceProtection",
+    "label": "Device protection",
+    "importance": 0.0653
+  },
+  {
+    "feature": "SeniorCitizen",
+    "label": "Senior citizen",
+    "importance": 0.0433
+  },
+  {
+    "feature": "PhoneService",
+    "label": "Phone service",
+    "importance": 0.0259
+  },
+  {
+    "feature": "avg_monthly_spend",
+    "label": "Average monthly spend",
+    "importance": 0.0219
+  },
+  {
+    "feature": "gender",
+    "label": "Gender",
+    "importance": 0.014
+  },
+  {
+    "feature": "Partner",
+    "label": "Has a partner",
+    "importance": 0.0136
+  }
+]
