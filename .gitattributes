@@ -4,4 +4,4 @@
 *.joblib binary
 
 # Count the EDA notebook as documentation, not code, in GitHub language stats
-*.ipynb linguist-documentation
+*.ipynb linguist-documentation linguist-detectable=false
